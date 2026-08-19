@@ -1,0 +1,15 @@
+{
+  "name": "hotel-management-lite",
+  "version": "1.0.0",
+  "description": "Lightweight Hotel Management System - no MySQL, data stored in a single JSON file",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-validator": "^7.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

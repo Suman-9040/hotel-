@@ -1,0 +1,452 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "name": "System Admin",
+      "email": "admin@hotel.com",
+      "password": "$2a$10$DdggGg01yilYELIpxxZiu.8HlMXlZvkwJbsxxbH514T076jqqeJ0i",
+      "phone": "+91-9876500001",
+      "role": "admin",
+      "is_active": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "user_id": 2,
+      "name": "John Carter",
+      "email": "john@example.com",
+      "password": "$2a$10$AwJruyJJUkvUX1girOH6y.WorHkIOTtG6Wm1POVPRDjMN3i91aEja",
+      "phone": "+91-9876500002",
+      "role": "customer",
+      "is_active": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "user_id": 3,
+      "name": "Maria Lopez",
+      "email": "maria@example.com",
+      "password": "$2a$10$AwJruyJJUkvUX1girOH6y.WorHkIOTtG6Wm1POVPRDjMN3i91aEja",
+      "phone": "+91-9876500003",
+      "role": "customer",
+      "is_active": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "user_id": 4,
+      "name": "David Kim",
+      "email": "david@example.com",
+      "password": "$2a$10$AwJruyJJUkvUX1girOH6y.WorHkIOTtG6Wm1POVPRDjMN3i91aEja",
+      "phone": "+91-9876500004",
+      "role": "customer",
+      "is_active": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "user_id": 5,
+      "name": "Suman Kishore Behera",
+      "email": "beherasumankishore@gmail.com",
+      "password": "$2a$10$xNoNGhNaoSxQBwKtQfH/Uex89YRJele3SSXItg06.MZJzEuTroDZu",
+      "phone": "+919040760959",
+      "role": "customer",
+      "is_active": 1,
+      "created_at": "2026-08-19 16:47:29"
+    }
+  ],
+  "hotels": [
+    {
+      "hotel_id": 1,
+      "name": "Grand Royal Palace",
+      "city": "Mumbai",
+      "address": "12 Marine Drive, Mumbai 400020",
+      "description": "Luxury 5-star beachfront hotel with a rooftop infinity pool, fine dining and a full-service spa.",
+      "star_rating": 5,
+      "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "hotel_id": 2,
+      "name": "The Cozy Inn",
+      "city": "Delhi",
+      "address": "45 Connaught Place, New Delhi 110001",
+      "description": "Boutique hotel in the heart of the city with warm rooms and a famous rooftop cafe.",
+      "star_rating": 3,
+      "image_url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "hotel_id": 3,
+      "name": "Hill View Resort",
+      "city": "Shimla",
+      "address": "8 Mall Road, Shimla 171001",
+      "description": "Scenic mountain resort with valley views, bonfire nights and guided trekking.",
+      "star_rating": 4,
+      "image_url": "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "hotel_id": 4,
+      "name": "The Sea Pearl",
+      "city": "Goa",
+      "address": "5 Candolim Beach Road, Goa 403515",
+      "description": "Boutique beachfront resort with private cabanas, a saltwater pool and sunset dining on the sand.",
+      "star_rating": 5,
+      "image_url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "hotel_id": 5,
+      "name": "Heritage Haveli",
+      "city": "Jaipur",
+      "address": "27 Hawa Mahal Road, Jaipur 302002",
+      "description": "A restored 19th-century haveli with hand-painted frescoes, rooftop dining and a heritage courtyard.",
+      "star_rating": 4,
+      "image_url": "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "hotel_id": 6,
+      "name": "Business Bay Suites",
+      "city": "Bengaluru",
+      "address": "3 MG Road, Bengaluru 560001",
+      "description": "Modern serviced suites designed for business travellers with co-working space and express check-in.",
+      "star_rating": 4,
+      "image_url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "hotel_id": 7,
+      "name": "Mountain Pine Lodge",
+      "city": "Manali",
+      "address": "19 Old Manali Road, Manali 175131",
+      "description": "Cosy pine-wood lodge with a fireplace lounge, mountain-view balconies and guided local treks.",
+      "star_rating": 3,
+      "image_url": "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "hotel_id": 8,
+      "name": "Skyline Grand",
+      "city": "Chennai",
+      "address": "88 Anna Salai, Chennai 600002",
+      "description": "High-rise 5-star hotel with a sky lounge, rooftop pool and panoramic city views.",
+      "star_rating": 5,
+      "image_url": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "created_by": 1,
+      "created_at": "2026-08-19 15:16:19"
+    }
+  ],
+  "rooms": [
+    {
+      "room_id": 1,
+      "hotel_id": 1,
+      "room_number": "101",
+      "room_type": "Single",
+      "price_per_night": 5000,
+      "capacity": 1,
+      "status": "Booked",
+      "image_url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+    },
+    {
+      "room_id": 2,
+      "hotel_id": 1,
+      "room_number": "102",
+      "room_type": "Double",
+      "price_per_night": 8000,
+      "capacity": 2,
+      "status": "Booked",
+      "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+    },
+    {
+      "room_id": 3,
+      "hotel_id": 1,
+      "room_number": "201",
+      "room_type": "Deluxe",
+      "price_per_night": 12000,
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800"
+    },
+    {
+      "room_id": 4,
+      "hotel_id": 1,
+      "room_number": "301",
+      "room_type": "Suite",
+      "price_per_night": 25000,
+      "capacity": 4,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+    },
+    {
+      "room_id": 5,
+      "hotel_id": 2,
+      "room_number": "A01",
+      "room_type": "Single",
+      "price_per_night": "2200.00",
+      "capacity": 1,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+    },
+    {
+      "room_id": 6,
+      "hotel_id": 2,
+      "room_number": "A02",
+      "room_type": "Double",
+      "price_per_night": "3800.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800"
+    },
+    {
+      "room_id": 7,
+      "hotel_id": 3,
+      "room_number": "B01",
+      "room_type": "Double",
+      "price_per_night": "6500.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1556955112-28cde3817b0a?w=800"
+    },
+    {
+      "room_id": 8,
+      "hotel_id": 3,
+      "room_number": "B02",
+      "room_type": "Deluxe",
+      "price_per_night": "9500.00",
+      "capacity": 3,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800"
+    },
+    {
+      "room_id": 9,
+      "hotel_id": 4,
+      "room_number": "101",
+      "room_type": "Deluxe",
+      "price_per_night": "11000.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+    },
+    {
+      "room_id": 10,
+      "hotel_id": 4,
+      "room_number": "201",
+      "room_type": "Suite",
+      "price_per_night": "22000.00",
+      "capacity": 4,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+    },
+    {
+      "room_id": 11,
+      "hotel_id": 5,
+      "room_number": "101",
+      "room_type": "Double",
+      "price_per_night": "7000.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+    },
+    {
+      "room_id": 12,
+      "hotel_id": 5,
+      "room_number": "102",
+      "room_type": "Deluxe",
+      "price_per_night": "10000.00",
+      "capacity": 3,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=800"
+    },
+    {
+      "room_id": 13,
+      "hotel_id": 5,
+      "room_number": "201",
+      "room_type": "Suite",
+      "price_per_night": "15000.00",
+      "capacity": 4,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800"
+    },
+    {
+      "room_id": 14,
+      "hotel_id": 6,
+      "room_number": "101",
+      "room_type": "Single",
+      "price_per_night": "4500.00",
+      "capacity": 1,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+    },
+    {
+      "room_id": 15,
+      "hotel_id": 6,
+      "room_number": "102",
+      "room_type": "Double",
+      "price_per_night": "6500.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1556955112-28cde3817b0a?w=800"
+    },
+    {
+      "room_id": 16,
+      "hotel_id": 6,
+      "room_number": "201",
+      "room_type": "Deluxe",
+      "price_per_night": "9000.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed?w=800"
+    },
+    {
+      "room_id": 17,
+      "hotel_id": 7,
+      "room_number": "101",
+      "room_type": "Double",
+      "price_per_night": "3500.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+    },
+    {
+      "room_id": 18,
+      "hotel_id": 7,
+      "room_number": "102",
+      "room_type": "Deluxe",
+      "price_per_night": "5200.00",
+      "capacity": 3,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+    },
+    {
+      "room_id": 19,
+      "hotel_id": 8,
+      "room_number": "101",
+      "room_type": "Deluxe",
+      "price_per_night": "12000.00",
+      "capacity": 2,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+    },
+    {
+      "room_id": 20,
+      "hotel_id": 8,
+      "room_number": "201",
+      "room_type": "Suite",
+      "price_per_night": "26000.00",
+      "capacity": 4,
+      "status": "Available",
+      "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": 1,
+      "user_id": 12,
+      "room_id": 2,
+      "check_in_date": "2026-08-27",
+      "check_out_date": "2026-08-28",
+      "status": "Confirmed",
+      "total_amount": 8000,
+      "created_at": "2026-08-19 16:46:25"
+    }
+  ],
+  "payments": [
+    {
+      "payment_id": 1,
+      "booking_id": 1,
+      "amount": 8000,
+      "payment_method": "Card",
+      "payment_status": "Failed",
+      "transaction_ref": "2CF08E6B9D532DD5",
+      "paid_at": null
+    },
+    {
+      "payment_id": 2,
+      "booking_id": 1,
+      "amount": 8000,
+      "payment_method": "NetBanking",
+      "payment_status": "Success",
+      "transaction_ref": "32BC7FFAF324298F",
+      "paid_at": "2026-08-19 16:46:42"
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": 1,
+      "user_id": 2,
+      "hotel_id": 1,
+      "rating": 5,
+      "comment": "Absolutely stunning property and impeccable service.",
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "review_id": 2,
+      "user_id": 2,
+      "hotel_id": 2,
+      "rating": 4,
+      "comment": "Great location and very comfortable rooms.",
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "review_id": 3,
+      "user_id": 3,
+      "hotel_id": 3,
+      "rating": 4,
+      "comment": "Beautiful views, breakfast could be better.",
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "review_id": 4,
+      "user_id": 4,
+      "hotel_id": 1,
+      "rating": 4,
+      "comment": "Wonderful stay, will come back again.",
+      "created_at": "2026-08-19 14:33:55"
+    },
+    {
+      "review_id": 10,
+      "user_id": 2,
+      "hotel_id": 4,
+      "rating": 5,
+      "comment": "The beach cabanas and sunset dining were unforgettable.",
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "review_id": 11,
+      "user_id": 3,
+      "hotel_id": 5,
+      "rating": 4,
+      "comment": "A charming heritage property with lovely hospitality.",
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "review_id": 12,
+      "user_id": 4,
+      "hotel_id": 6,
+      "rating": 5,
+      "comment": "Perfect for business trips; fast Wi-Fi and great location.",
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "review_id": 13,
+      "user_id": 2,
+      "hotel_id": 7,
+      "rating": 4,
+      "comment": "Cozy lodge, beautiful mountain views from the balcony.",
+      "created_at": "2026-08-19 15:16:19"
+    },
+    {
+      "review_id": 14,
+      "user_id": 3,
+      "hotel_id": 8,
+      "rating": 5,
+      "comment": "Sky lounge has the best city view in Chennai.",
+      "created_at": "2026-08-19 15:16:19"
+    }
+  ]
+}

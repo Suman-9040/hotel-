@@ -57,6 +57,12 @@ hotel-management-system/
 │   ├── css/style.css
 │   └── js/api.js, auth.js, hotels.js, roomDetails.js, booking.js,
 │       dashboard.js, admin.js, reports.js
+├── server-lite/
+│   ├── server.js        (same API, no MySQL - single JSON file)
+│   ├── store.js
+│   ├── data.json        (all data, auto-persisted)
+│   ├── package.json
+│   └── start.cmd        (double-click to run)
 └── README.md
 ```
 
@@ -118,6 +124,23 @@ The server boots on `http://localhost:5000` after successfully connecting to MyS
 |----------|-------------------|---------------|
 | Admin    | admin@hotel.com   | Admin@123     |
 | Customer | john@example.com  | Customer@123  |
+
+## Lightweight mode (no MySQL)
+
+Don't want a database server? Run the **`server-lite`** variant instead - it exposes
+the exact same API and frontend but stores everything in a single `data.json` file
+(next to the server), so no MySQL is needed at all.
+
+```bash
+cd server-lite
+npm install        # one time only
+node server.js     # or double-click start.cmd
+```
+
+Open **http://localhost:5000**. All features work identically (auth, availability,
+bookings, payments, reviews, reports, customer management); every write is saved to
+`data.json` automatically. `start.cmd` installs dependencies on first run, so a
+non-technical user only needs to double-click it.
 
 ## API Endpoints
 
