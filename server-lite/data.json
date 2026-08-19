@@ -43,12 +43,12 @@
     {
       "user_id": 5,
       "name": "Suman Kishore Behera",
-      "email": "beherasumankishore@gmail.com",
-      "password": "$2a$10$xNoNGhNaoSxQBwKtQfH/Uex89YRJele3SSXItg06.MZJzEuTroDZu",
+      "email": "sumankishorebehera@gmail.com",
+      "password": "$2a$10$3z79GE/VH/JBcHjz/9zAVeNvJpgErM17yhxPeXuufz9QmG5vGXRkq",
       "phone": "+919040760959",
       "role": "customer",
       "is_active": 1,
-      "created_at": "2026-08-19 16:47:29"
+      "created_at": "2026-08-19 17:20:18"
     }
   ],
   "hotels": [
@@ -327,9 +327,9 @@
       "hotel_id": 8,
       "room_number": "101",
       "room_type": "Deluxe",
-      "price_per_night": "12000.00",
+      "price_per_night": 12000,
       "capacity": 2,
-      "status": "Available",
+      "status": "Booked",
       "image_url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
     },
     {
@@ -337,7 +337,7 @@
       "hotel_id": 8,
       "room_number": "201",
       "room_type": "Suite",
-      "price_per_night": "26000.00",
+      "price_per_night": 26000,
       "capacity": 4,
       "status": "Available",
       "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
@@ -346,33 +346,24 @@
   "bookings": [
     {
       "booking_id": 1,
-      "user_id": 12,
-      "room_id": 2,
-      "check_in_date": "2026-08-27",
+      "user_id": 5,
+      "room_id": 19,
+      "check_in_date": "2026-08-21",
       "check_out_date": "2026-08-28",
       "status": "Confirmed",
-      "total_amount": 8000,
-      "created_at": "2026-08-19 16:46:25"
+      "total_amount": 84000,
+      "created_at": "2026-08-19 17:20:40"
     }
   ],
   "payments": [
     {
       "payment_id": 1,
       "booking_id": 1,
-      "amount": 8000,
-      "payment_method": "Card",
-      "payment_status": "Failed",
-      "transaction_ref": "2CF08E6B9D532DD5",
-      "paid_at": null
-    },
-    {
-      "payment_id": 2,
-      "booking_id": 1,
-      "amount": 8000,
+      "amount": 84000,
       "payment_method": "NetBanking",
       "payment_status": "Success",
-      "transaction_ref": "32BC7FFAF324298F",
-      "paid_at": "2026-08-19 16:46:42"
+      "transaction_ref": "E95DDC506AB6DF1D",
+      "paid_at": "2026-08-19 17:20:49"
     }
   ],
   "reviews": [

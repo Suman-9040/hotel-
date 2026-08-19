@@ -50,19 +50,22 @@ hotel-management-system/
 ├── database/
 │   ├── schema.sql      (DDL)
 │   └── seed.sql        (sample data + bcrypt-hashed passwords)
-├── frontend/
+├── public/               (frontend - also served on Vercel's CDN)
 │   ├── index.html, login.html, register.html
 │   ├── hotels.html, room-details.html, booking.html, payment.html
 │   ├── customer-dashboard.html, admin-dashboard.html, reports.html
 │   ├── css/style.css
 │   └── js/api.js, auth.js, hotels.js, roomDetails.js, booking.js,
 │       dashboard.js, admin.js, reports.js
+├── server.js             (Express entrypoint - local run AND Vercel deployment)
 ├── server-lite/
-│   ├── server.js        (same API, no MySQL - single JSON file)
-│   ├── store.js
-│   ├── data.json        (all data, auto-persisted)
+│   ├── app.js            (the Express app: all routes)
+│   ├── server.js         (local runner for server-lite)
+│   ├── store.js          (data.json locally, Vercel KV on deploy)
+│   ├── data.json         (all data, auto-persisted)
 │   ├── package.json
-│   └── start.cmd        (double-click to run)
+│   └── start.cmd         (double-click to run)
+├── DEPLOY.md             (Vercel deployment guide)
 └── README.md
 ```
 
@@ -116,7 +119,7 @@ npm install
 npm run dev
 ```
 
-The server boots on `http://localhost:5000` after successfully connecting to MySQL. The frontend is served from the same origin, so open **http://localhost:5000** in your browser. (You may also open the `frontend/*.html` files with a static server such as VS Code Live Server — CORS is pre-configured.)
+The server boots on `http://localhost:5000`. The frontend is served from the same origin, so open **http://localhost:5000** in your browser. (You may also open the `public/*.html` files with a static server such as VS Code Live Server — CORS is pre-configured.)
 
 ## Default Login Credentials
 
@@ -125,17 +128,25 @@ The server boots on `http://localhost:5000` after successfully connecting to MyS
 | Admin    | admin@hotel.com   | Admin@123     |
 | Customer | john@example.com  | Customer@123  |
 
-## Lightweight mode (no MySQL)
+## Lightweight mode (no MySQL) — recommended
 
-Don't want a database server? Run the **`server-lite`** variant instead - it exposes
-the exact same API and frontend but stores everything in a single `data.json` file
-(next to the server), so no MySQL is needed at all.
+No database server needed. The root `server.js` exposes the exact same API and
+frontend but stores everything in `server-lite/data.json` (auto-persisted), so
+no MySQL is required at all.
 
 ```bash
-cd server-lite
 npm install        # one time only
-node server.js     # or double-click start.cmd
+npm run dev        # or double-click server-lite/start.cmd
 ```
+
+Open **http://localhost:5000**.
+
+## Deploy to Vercel
+
+This app deploys to Vercel with zero configuration (Express is detected
+automatically). Data persists in **Vercel KV** instead of `data.json`. See
+**`DEPLOY.md`** for step-by-step instructions (`vercel link` → create KV → add
+env vars → `vercel --prod`).
 
 Open **http://localhost:5000**. All features work identically (auth, availability,
 bookings, payments, reviews, reports, customer management); every write is saved to

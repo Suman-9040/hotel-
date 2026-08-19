@@ -1,10 +1,11 @@
 /* ============================================
    api.js - Fetch wrapper with auth token handling
    ============================================ */
-const isLocalStaticServer =
+const isLiveServer =
   (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') &&
-  window.location.port !== '5000';
-const API_BASE = isLocalStaticServer ? 'http://127.0.0.1:5000/api' : '/api';
+  window.location.port !== '5000' &&
+  window.location.port !== '3000'; // 3000 = vercel dev (same-origin /api)
+const API_BASE = isLiveServer ? 'http://127.0.0.1:5000/api' : '/api';
 
 // Token storage helpers
 function getToken() {
